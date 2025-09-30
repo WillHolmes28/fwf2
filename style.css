@@ -96,4 +96,8 @@ a:hover {
   .text {
     font-size: 0.5rem;
   }
+
+  .fminicidio { 
+    width: 50%;
+  }
 }
