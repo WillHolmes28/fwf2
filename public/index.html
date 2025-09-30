@@ -15,11 +15,10 @@
 
 <body>
   <header>
-    <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg bg-light border-bottom border-body" data-bs-theme="dark">
       <div class="container-fluid">
-        <a class="navbar-brand" href="#">F
-          w
-          F
+        <a class="navbar-brand" href="#">
+          <img class="logo" src="logo.jpg" alt="">
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
           aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -27,33 +26,10 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="index2.html">Link</a>
-            </li>
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                aria-expanded="false">
-                Dropdown
-              </a>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="#">Action</a></li>
-                <li><a class="dropdown-item" href="#">Another action</a></li>
-                <li>
-                  <hr class="dropdown-divider">
-                </li>
-                <li><a class="dropdown-item" href="#">Something else here</a></li>
-              </ul>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-            </li>
           </ul>
           <form class="d-flex" role="search">
             <input id="searchInput" class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-            <button class="btn btn-outline-success" type="button">Search</button>
+            <button class="btn btn-outline-danger" type="button">Search</button>
           </form>
         </div>
       </div>
@@ -63,237 +39,256 @@
     </div>
   </header>
 
-  <div class="d-flex justify-content-center align-items-center vh-100">
-    <div id="carouselExampleCaptions" class="carousel slide carousel-fade w-50">
-      <div class="carousel-indicators">
-        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
-          aria-current="true" aria-label="Slide 1"></button>
-        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-          aria-label="Slide 2"></button>
-        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-          aria-label="Slide 3"></button>
-      </div>
-      <div class="carousel-inner">
-        <div class="carousel-item active">
-          <img src="Protecao-a-Mulher.jpeg" class="d-block w-100" alt="...">
-          <div class="carousel-caption d-none d-md-block">
-            <h5>First slide label</h5>
-            <p>Some representative placeholder content for the first slide.</p>
-          </div>
-        </div>
-        <div class="carousel-item">
-          <img src="protecao-mulheres-860x570.png" class="d-block w-100" alt="...">
-          <div class="carousel-caption d-none d-md-block">
-            <h5>Second slide label</h5>
-            <p>Some representative placeholder content for the second slide.</p>
-          </div>
-        </div>
-        <div class="carousel-item">
-          <img src="campanha-contra-violencia-860x570.jpg" class="d-block w-100" alt="...">
-          <div class="carousel-caption d-none d-md-block">
-            <h5>Third slide label</h5>
-            <p>Some representative placeholder content for the third slide.</p>
-          </div>
-        </div>
-      </div>
-      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
-        data-bs-slide="prev">
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
-        data-bs-slide="next">
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
+  <div id="carouselExampleIndicators" class="carousel slide w-75 mx-auto">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
     </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="Protecao-a-Mulher.jpeg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="campanha-contra-violencia-860x570.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="protecao-mulheres-860x570.png" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
   </div>
+  <div class="content01">
+    <div>
+      <h1 class="title">
+        O que é juventude?
+      </h1>
+      <div class="content">
+        <p class="text">No Brasil são consideradas jovens as pessoas com idade entre 15 e 29 anos de idade. Contudo, esse conceito
+          etário
+          é ampliado sob a perspectiva de que a juventude não é homogênea, mas uma condição que se manifesta em vários
+          contextos, tais como classe social, etnia, raça e gênero.
+          O termo juventudes carrega a ideia de diversidade, das múltiplas experiências e realidades dos jovens, que são
+          influenciadas pela sociedade e pela maneira como cada grupo vivencia a transição para a vida adulta, assim
+          como
+          os
+          desafios e oportunidades que lhe são apresentados nesta jornada.
+        </p>
+        <img src="juvenal.jpg" alt="juventude brasil gênero raça">
+      </div>
+      <h1 class="title">
+        Desafios da Comunidade Feminina LGBTQIAPN+
 
-  <div>
-    <h1>
-      O que é juventude?
-    </h1>
-    <p>No Brasil são consideradas jovens as pessoas com idade entre 15 e 29 anos de idade. Contudo, esse conceito etário
-      é ampliado sob a perspectiva de que a juventude não é homogênea, mas uma condição que se manifesta em vários
-      contextos, tais como classe social, etnia, raça e gênero.
-    </p>
-    <p>
-      O termo juventudes carrega a ideia de diversidade, das múltiplas experiências e realidades dos jovens, que são
-      influenciadas pela sociedade e pela maneira como cada grupo vivencia a transição para a vida adulta, assim como os
-      desafios e oportunidades que lhe são apresentados nesta jornada.
-    </p>
-    <p>
-      Em outras palavras, por reconhecer que as experiências juvenis se constroem a partir de determinações sociais e
-      culturais, a expressão juventudes é uma categoria sociológica que permite entender a complexidade e a diversidade
-      enfrentada pelos jovens no seu processo de amadurecimento e construção de uma vida autônoma.
-    </p>
-    <p>
-      Assim, é possível identificar várias juventudes: a feminina, a negra, e periférica, a LGBTQIAPN+, a estrangeira, a
-      indigena, e quilombola, a urbana, a rural e a da pessoa com deficiência, dentre outras, afinal não se trata de uma
-      lista fechada.
-    </p>
-    <p>
-      Apesar desta categorização, a realidade é bem mais complexa, sem delimitações tão precisas. Em um país como o
-      Brasil, o jovem experimenta em sua vida dificuldades que se sobrepõem, como àquelas vivenciadas pela juventude
-      feminina negra.
-    </p>
-    <p>
-      A juventude feminina vive em um contexto de contradições: de um lado, mais acesso à informação, liberdade de
-      expressão e conquistas sociais; de outro, ainda enfrenta pressões sociais, estéticas e comportamentais, visto que
-      mulheres jovens são orientadas a buscar sua autonomia, porém tem que lidar com os papéis sociais predeterminados
-      ligados ao cuidado da família e às expectativas de “feminilidade”.
-    </p>
-    <p>
-      Segundo o IBGE, em 2023, um percentual maior de mulheres de 18 a 24 anos frequentava a escola (33,4% frente a
-      27,7% dos homens). Além disso, 25,1% delas eram estudantes de graduação e 5,1% tinham este grau concluído. Por
-      outro lado, 41,9% das mulheres não frequentam ou abandonam o ensino formal antes do término desta etapa em razão
-      dos afazeres domésticos ou o cuidado de pessoas.
-    </p>
-    <p>
-      Logo, mulheres jovens têm maior dificuldade de inserção no mercado de trabalho formal, e, inevitavelmente, são
-      levadas a profissões vistas como “adequadas” ao gênero, reforçando desigualdades, criando uma barreira ao acesso
-      em cargos e carreiras de liderança
-    </p>
-    <p>
-      Finalmente, quando conseguem emprego, enfrentam salários mais baixos, maiores taxas de informalidade e subemprego,
-      como observado no 3º Relatório de Transparência Salarial (2024), o qual demonstrou que, em empresas com 100+
-      funcionários, as mulheres ganham em média 20,9% menos que os homens.
-    </p>
+      </h1>
+      <div class="content">
+        <img src="lgbtqia.jpg" alt="lgbtqia+">
+        <p class="text">
+          Em outras palavras, por reconhecer que as experiências juvenis se constroem a partir de determinações sociais
+          e
+          culturais, a expressão juventudes é uma categoria sociológica que permite entender a complexidade e a
+          diversidade
+          enfrentada pelos jovens no seu processo de amadurecimento e construção de uma vida autônoma.
 
-    <p>
-      Além da luta contra a desigualdade de gênero, a juventude feminina ainda enfrenta uma batalha para exercer seu o
-      direito à segurança e à integridade física e psicológica, que ainda não são plenamente assegurados.
-    </p>
-    <p>
-      Segundo os dados levantados pela Fundação Oswaldo Cruz, no Panorama da situação de saúde de jovens brasileiros, em
-      2019, a violência atingiu a juventude 2,07 vezes mais que a população adulta.
-    </p>
-    <p>
-      O Brasil registrou 24.217 homicídios de jovens em 2021, onde a principal causa é a violência.
-    </p>
-    <p>
-      Segundo o Ministério da Igualdade Racial, para além da violência urbana, a violência racial é um dos maiores
-      desafios que o estado brasileiro precisa enfrentar. Afinal de contas, as principais vítimas da violência urbana
-      são os jovens negros.
-    </p>
-    <p>
-      Assim, quando analisados os dados referentes a condições de vida da juventude negra, não se pode deixar de
-      enfrentar a questão que se explicita: a discriminação racial que os atinge.
-    </p>
-    <p>
-      A jovem negra Vitória Canuto, de 18 anos, contou que sentiu na pele o racismo em seu ambiente de trabalho, ao
-      denunciar a tentativa de furto de algumas peças de roupas por algumas clientes: “junta com uma amiga em um
-      trabalho, a amiga era um pouco mais escura, entraram duas clientes, clientes brancas que roubaram roupas, não
-      tinham pagado nada, e elas dizerem: Vocês vão acreditar nestas duas pretas / negras e não em nós?" (sic).
-    </p>
-    <p>
-      A pergunta que fica é: como a sociedade brasileira pode modificar esse quadro?
-    </p>
-    <p>
-      Somente é possível o enfrentamento da violência urbana, do racismo estrutural e da desigualdade de gênero por meio
-      de uma forte atuação estatal, por meio da formatação de políticas públicas para o acolhimento dos jovens, e por
-      campanhas educativas para conscientização da sociedade em geral.
-    </p>
-    <h1>
-      → Legislação Protetiva:
-    </h1>
-    <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm">Estatuto da Juventude (Lei nº
-      12.852/2013)</a>
-    <br>
-    <a href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm">Lei Maria da Penha (Lei nº
-      11.340/2006)
-    </a>
-    <br>
-    <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14611.htm">Lei da Igualdade Salarial (Lei nº
-      14.611/2023)</a>
-    <h1>Política Públicas:</h1>
-    <a
-      href="https://www.gov.br/mulheres/pt-br/acesso-a-informacao/acoes-e-programas/programa-mulher-viver-sem-violencia">Programa
-      Mulher Viver sem Violência (2013):</a>
-    <p> Criação da Casa da Mulher Brasileira, espaços integrados para acolhimento e
-      atendimento às vítimas.</p>
-    <a
-      href="https://www.gov.br/mdh/pt-br/navegue-por-temas/politicas-para-mulheres/arquivo/assuntos/violencia/pacto-nacional">Pacto
-      Nacional pelo Enfrentamento à Violência contra as Mulheres:</a>
-    <p>Articula União, estados e municípios no combate à violência de gênero.
-    </p>
-    <a
-      href="https://www.gov.br/mulheres/pt-br/acesso-a-informacao/participacao-social/arquivo1planonacionaldepoliticasparaasmulheres.pdf">Plano
-      Nacional de Políticas para as Mulheres (PNPM):</a>
-    <p>Define metas para igualdade de gênero em diversas áreas (educação, saúde, autonomia econômica).
-    </p>
-    <a href="https://www.gov.br/igualdaderacial/pt-br/assuntos/plano-juventude-negra-viva">Plano Juventude Negra Viva
-      (PJNV):</a>
-    <p>Busca a redução das vulnerabilidades que afetam a juventude negra brasileira e a violência letal alicerçada no
-      racismo estrutural.
-    </p>
+          Assim, é possível identificar várias juventudes: a feminina, a negra, e periférica, a LGBTQIAPN+, a
+          estrangeira,
+          a
+          indigena, e quilombola, a urbana, a rural e a da pessoa com deficiência, dentre outras, afinal não se trata de
+          uma
+          lista fechada.
+        </p>
+      </div>
+      <h1 class="title">
+        desigualdade Salarial
 
-    <h1>
-      → Serviços:
+      </h1>
+      <div class="content">
+        <p class="text">
+          Apesar desta categorização, a realidade é bem mais complexa, sem delimitações tão precisas. Em um país como o
+          Brasil, o jovem experimenta em sua vida dificuldades que se sobrepõem, como àquelas vivenciadas pela juventude
+          feminina negra.
+          A juventude feminina vive em um contexto de contradições: de um lado, mais acesso à informação, liberdade de
+          expressão e conquistas sociais; de outro, ainda enfrenta pressões sociais, estéticas e comportamentais, visto
+          que
+          mulheres jovens são orientadas a buscar sua autonomia, porém tem que lidar com os papéis sociais
+          predeterminados
+          ligados ao cuidado da família e às expectativas de “feminilidade”.
+          Segundo o IBGE, em 2023, um percentual maior de mulheres de 18 a 24 anos frequentava a escola (33,4% frente a
+          27,7% dos homens). Além disso, 25,1% delas eram estudantes de graduação e 5,1% tinham este grau concluído. Por
+          outro lado, 41,9% das mulheres não frequentam ou abandonam o ensino formal antes do término desta etapa em
+          razão
+          dos afazeres domésticos ou o cuidado de pessoas.
+        </p>
+        <img src="desigual.jpg" alt="IBGE">
 
-    </h1>
-    <h2>
-      Ligue 180 Central de Atendimento à Mulher
-    </h2>
-    <p>
-      Ligue 180 é um serviço de utilidade pública essencial para o enfrentamento à violência contra as mulheres. A
-      ligação é gratuita e o serviço funciona 24 horas por dia, todos os dias da semana,que presta os seguintes
-      atendimentos:
-    </p>
-    <ul>
-      <li>orientação sobre leis, direitos das mulheres e serviços da rede de atendimento: Casa da Mulher Brasileira,
-        Centros de Referências, Delegacias de Atendimento à Mulher (Deam)Defensorias Públicas, Núcleos Integrados de
-        Atendimento às Mulheres, entre outros; </li>
-      <li>informações sobre a localidade dos serviços especializados da rede de atendimento;
-      </li>
-      <li>registro e encaminhamento de denúncias aos órgãos competentes;
-      </li>
-      <li>registro de reclamações e elogios sobre os atendimentos prestados pelos serviços da rede de atendimento.</li>
-    </ul>
-    <p>É possível fazer a ligação de qualquer lugar do Brasil ou acionar o canal via chat no Whatsapp (61) 9610-0180. Em
-      casos de emergência, deve ser acionada a Polícia Militar, por meio do 190.
-    </p>
-    <h2>
-      Casa da Mulher Brasileira
-    </h2>
-    <p>Endereço: Rua Teles de Sousa, s/n, Couto Fernandes – Fortaleza/CE, CEP: 60.442-060</p>
-    <h2>Telefones:
-    </h2>
-    <ul>
-      <li>Recepção: (85) 3108.2998 / 2999</li>
-      <li>Administrativo: (85) 3108.2931 / 2992</li>
-      <li>Coordenação: (85) 3108.2993 / 2994</li>
-    </ul>
-    <h2>
-      Delegacia de Defesa da Mulher de Fortaleza (DDM-F)
-    </h2>
-    <p>
-      Endereço: Rua Teles de Sousa, s/n, Couto Fernandes – Fortaleza/CE (Casa da Mulher Brasileira), CEP: 60.442-060.
-      Telefones: (85) 3108.2950 / 2955
-    </p>
-    <h2>
-      Disque 100
-    </h2>
-    <p>
-      O Disque Direitos Humanos recebe denúncias de violações de direitos humanos por meio do WhatsApp (61) 99611-0100;
-      Telegram (digitar "direitoshumanosbrasil" na busca do aplicativo); página da Ouvidoria Nacional de Direitos
-      Humanos, no site do Ministério dos Direitos Humanos e da Cidadania.
-    </p>
-    <h1>Delegacia de Repressão aos Crimes por Discriminação Racial, Religiosa ou Orientação Sexual (Decrim)</h1>
-    <p>
-      As denúncias podem ser feitas presencialmente na Decrim, ou por ligação via (85) 98878-8325, além da possibilidade
-      de serem repassadas via 181, o Disque-Denúncia da Secretaria da Segurança Pública e Defesa Social (SSPDS), ou para
-      o (85) 3101-0181, que é o número de WhatsApp, pelo qual podem ser feitas denúncias via mensagem, áudio, vídeo e
-      fotografia ou ainda via “e-denúncia”, o site do serviço 181, por meio do endereço eletrônico:
-      https://disquedenuncia181.sspds.ce.gov.br/.
-    </p>
+      </div>
+      <h1 class="title">
+        Feminicidio!!
+
+      </h1>
+      <div class="content">
+        <p class="text">
+          Logo, mulheres jovens têm maior dificuldade de inserção no mercado de trabalho formal, e, inevitavelmente, são
+          levadas a profissões vistas como “adequadas” ao gênero, reforçando desigualdades, criando uma barreira ao
+          acesso
+          em cargos e carreiras de liderança
+          Finalmente, quando conseguem emprego, enfrentam salários mais baixos, maiores taxas de informalidade e
+          subemprego,
+          como observado no 3º Relatório de Transparência Salarial (2024), o qual demonstrou que, em empresas com 100+
+          funcionários, as mulheres ganham em média 20,9% menos que os homens.
+          Além da luta contra a desigualdade de gênero, a juventude feminina ainda enfrenta uma batalha para exercer seu
+          o
+          direito à segurança e à integridade física e psicológica, que ainda não são plenamente assegurados.
+          Segundo os dados levantados pela Fundação Oswaldo Cruz, no Panorama da situação de saúde de jovens
+          brasileiros,
+          em
+          2019, a violência atingiu a juventude 2,07 vezes mais que a população adulta.
+          O Brasil registrou 24.217 homicídios de jovens em 2021, onde a principal causa é a violência.
+          Segundo o Ministério da Igualdade Racial, para além da violência urbana, a violência racial é um dos maiores
+          desafios que o estado brasileiro precisa enfrentar. Afinal de contas, as principais vítimas da violência
+          urbana
+          são os jovens negros.
+          Assim, quando analisados os dados referentes a condições de vida da juventude negra, não se pode deixar de
+          enfrentar a questão que se explicita: a discriminação racial que os atinge.
+          A jovem negra Vitória Canuto, de 18 anos, contou que sentiu na pele o racismo em seu ambiente de trabalho, ao
+          denunciar a tentativa de furto de algumas peças de roupas por algumas clientes: “junta com uma amiga em um
+          trabalho, a amiga era um pouco mais escura, entraram duas clientes, clientes brancas que roubaram roupas, não
+          tinham pagado nada, e elas dizerem: Vocês vão acreditar nestas duas pretas / negras e não em nós?" (sic).
+          A pergunta que fica é: como a sociedade brasileira pode modificar esse quadro?
+          Somente é possível o enfrentamento da violência urbana, do racismo estrutural e da desigualdade de gênero por
+          meio
+          de uma forte atuação estatal, por meio da formatação de políticas públicas para o acolhimento dos jovens, e
+          por
+          campanhas educativas para conscientização da sociedade em geral.
+        </p>
+        <img src="fminicidio.jpg" alt="violencia">
+
+      </div>
+
+    </div>
+    <div class="legistacaoLinks">
+      <h1>
+        → Legislação Protetiva:
+      </h1>
+      <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm">Estatuto da Juventude (Lei nº
+        12.852/2013)</a>
+      <br>
+      <a href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm">Lei Maria da Penha (Lei nº
+        11.340/2006)
+      </a>
+      <br>
+      <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14611.htm">Lei da Igualdade Salarial (Lei
+        nº
+        14.611/2023)</a>
+      </p>
+    </div>
+    <div class="plPublicasLinks">
+      <h1>Política Públicas:</h1>
+      <a
+        href="https://www.gov.br/mulheres/pt-br/acesso-a-informacao/acoes-e-programas/programa-mulher-viver-sem-violencia">Programa
+        Mulher Viver sem Violência (2013):</a>
+      <p> Criação da Casa da Mulher Brasileira, espaços integrados para acolhimento e
+        atendimento às vítimas.</p>
+      <a
+        href="https://www.gov.br/mdh/pt-br/navegue-por-temas/politicas-para-mulheres/arquivo/assuntos/violencia/pacto-nacional">Pacto
+        Nacional pelo Enfrentamento à Violência contra as Mulheres:</a>
+      <p>Articula União, estados e municípios no combate à violência de gênero.
+      </p>
+      <a
+        href="https://www.gov.br/mulheres/pt-br/acesso-a-informacao/participacao-social/arquivo1planonacionaldepoliticasparaasmulheres.pdf">Plano
+        Nacional de Políticas para as Mulheres (PNPM):</a>
+      <p>Define metas para igualdade de gênero em diversas áreas (educação, saúde, autonomia econômica).
+      </p>
+      <a href="https://www.gov.br/igualdaderacial/pt-br/assuntos/plano-juventude-negra-viva">Plano Juventude Negra Viva
+        (PJNV):</a>
+      <p>Busca a redução das vulnerabilidades que afetam a juventude negra brasileira e a violência letal alicerçada no
+        racismo estrutural.
+    </div>
+    <div class="servicos">
+      <h1>
+        → Serviços:
+      </h1>
+      <h2>
+        Ligue 180 Central de Atendimento à Mulher
+      </h2>
+      <p>
+        Ligue 180 é um serviço de utilidade pública essencial para o enfrentamento à violência contra as mulheres. A
+        ligação é gratuita e o serviço funciona 24 horas por dia, todos os dias da semana,que presta os seguintes
+        atendimentos:
+      </p>
+      <ul>
+        <li>orientação sobre leis, direitos das mulheres e serviços da rede de atendimento: Casa da Mulher Brasileira,
+          Centros de Referências, Delegacias de Atendimento à Mulher (Deam)Defensorias Públicas, Núcleos Integrados de
+          Atendimento às Mulheres, entre outros; </li>
+        <li>informações sobre a localidade dos serviços especializados da rede de atendimento;
+        </li>
+        <li>registro e encaminhamento de denúncias aos órgãos competentes;
+        </li>
+        <li>registro de reclamações e elogios sobre os atendimentos prestados pelos serviços da rede de atendimento.
+        </li>
+      </ul>
+      <p>É possível fazer a ligação de qualquer lugar do Brasil ou acionar o canal via chat no Whatsapp (61) 9610-0180.
+        Em
+        casos de emergência, deve ser acionada a Polícia Militar, por meio do 190.
+      </p>
+      <h2>
+        Casa da Mulher Brasileira
+      </h2>
+      <p>Endereço: Rua Teles de Sousa, s/n, Couto Fernandes – Fortaleza/CE, CEP: 60.442-060</p>
+      <h2>Telefones:
+      </h2>
+      <ul>
+        <li>Recepção: (85) 3108.2998 / 2999</li>
+        <li>Administrativo: (85) 3108.2931 / 2992</li>
+        <li>Coordenação: (85) 3108.2993 / 2994</li>
+      </ul>
+      <h2>
+        Delegacia de Defesa da Mulher de Fortaleza (DDM-F)
+      </h2>
+      <p>
+        Endereço: Rua Teles de Sousa, s/n, Couto Fernandes – Fortaleza/CE (Casa da Mulher Brasileira), CEP: 60.442-060.
+        Telefones: (85) 3108.2950 / 2955
+      </p>
+      <h2>
+        Disque 100
+      </h2>
+      <p>
+        O Disque Direitos Humanos recebe denúncias de violações de direitos humanos por meio do WhatsApp (61)
+        99611-0100;
+        Telegram (digitar "direitoshumanosbrasil" na busca do aplicativo); página da Ouvidoria Nacional de Direitos
+        Humanos, no site do Ministério dos Direitos Humanos e da Cidadania.
+      </p>
+      <h1>Delegacia de Repressão aos Crimes por Discriminação Racial, Religiosa ou Orientação Sexual (Decrim)</h1>
+      <p>
+        As denúncias podem ser feitas presencialmente na Decrim, ou por ligação via (85) 98878-8325, além da
+        possibilidade
+        de serem repassadas via 181, o Disque-Denúncia da Secretaria da Segurança Pública e Defesa Social (SSPDS), ou
+        para
+        o (85) 3101-0181, que é o número de WhatsApp, pelo qual podem ser feitas denúncias via mensagem, áudio, vídeo e
+        fotografia ou ainda via “e-denúncia”, o site do serviço 181, por meio do endereço eletrônico:
+        https://disquedenuncia181.sspds.ce.gov.br/.
+      </p>
+    </div>
+
   </div>
 
   <footer>
     <script>
       //tentar fazer uma busca baseada nos ids e classes de casa paragrafo
       const searchInput = document.getElementById("searchInput");
-      const elements = document.querySelectorAll("h1, h2, h3, p, li, a");
+      const contents = document.querySelectorAll(".content");
+      const elements = document.querySelectorAll("h1, h2, h3, p, li, div a, img");
 
       // cria a mensagem de "sem resultados"
       const noResults = document.getElementById("noResults")

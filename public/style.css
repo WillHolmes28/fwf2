@@ -1,0 +1,99 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #ffabbc;
+}
+
+.content {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: space-around;
+    gap: 20px;
+    background-color: rgba(234, 208, 218, 0.945);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    margin-top: 1rem;
+}
+
+.title {
+    margin-top: 1rem;
+    background-color: crimson;
+    color: white;
+    border-radius: 10px;
+}
+
+.content img {
+    padding: 25px;
+    width: 50%;
+    border-radius: 50px;
+}
+
+img:hover {
+    transform: scale(1.051);
+    transition: all 0.3s ease-in-out;
+}
+
+.logo {
+    width: 10%;
+    height: auto;
+}
+
+.text {
+    font-size: 1rem;
+}
+
+.legistacaoLinks {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 1rem;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(248, 162, 162);
+    transform: scale(1.051);
+    transition: all 0.3s ease-in-out;
+}
+
+.plPublicasLinks {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 1rem;
+}
+
+.servicos {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 1rem;
+}
+
+@media (max-width: 558px) {
+  .container {
+    flex-direction: column; /* empilha os elementos */
+    text-align: center;
+  }
+
+  img {
+    max-width: 50%; /* imagem nunca ultrapassa a tela */
+    height: auto;
+  }
+
+  p {
+    font-size: 16px; /* aumenta legibilidade no celular */
+  }
+  .text {
+    font-size: 0.5rem;
+  }
+}
